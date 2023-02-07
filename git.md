@@ -418,16 +418,16 @@ git checkout 9d51a7
 ```
 ~/.gitconfig  에 아래와 같이 설정
 [user]
-    email = ju@okcoinkr.com
+    email = ju@aa.com
     name = ju
 
 $ git config -l  (설정 확인)
-user.email=ju@okcoinkr.com
+user.email=ju@aa.com
 user.name=ju
 
 $ git commit -a -m '..'  (add 및 commit)
 $ git log -5 
-Author: ju <ju@okcoinkr.com>  (이름 <이메일> 이 정상적으로 보임)
+Author: ju <ju@aa.com>  (이름 <이메일> 이 정상적으로 보임)
 ```
 
 
