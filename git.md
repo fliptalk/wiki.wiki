@@ -158,6 +158,8 @@ git push -u origin master
 
 ### tip
 
+- 리모트에서 특정파일만 업데이트 받고 싶을 때 : https://velog.io/@elsa/git-remote%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95-%ED%8C%8C%EC%9D%BC%EB%A7%8C-%EB%B0%9B%EA%B3%A0-%EC%8B%B6%EC%9D%84-%EB%95%8C, https://stackoverflow.com/a/4427783
+
 - .gitignore 에 파일 추가 후, 기존 관리되던 내용 삭제 하기. 
 ```
 ## 파일 이라면
