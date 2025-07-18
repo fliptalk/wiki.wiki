@@ -75,7 +75,7 @@ $ git rebase -i 9e76605d   //8923928, 8923928, c636715 를 하나로 합치는 �
 ```
 - git rebase 로 브랜치 깔끔하기 관리하기 !!! : https://flyingsquirrel.medium.com/git-rebase-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-ce6816fa859d
 - git merge, merge and squash, rebase !!! : https://im-developer.tistory.com/182, https://meetup.toast.com/posts/122
-- 매우중요 git rebase 브랜치 합치기 cherry-pick !!!!!! : https://readystory.tistory.com/151 , https://blog.naver.com/wordcloud/222553268491
+- 매우중요 git rebase 브랜치 합치기 cherry-pick !!!!!! : https://readystory.tistory.com/151 , https://blog.naver.com//222553268491
 - git fetch 연습 !!! : https://velog.io/@junghyunhao/git-%EC%93%B0%EB%8A%94-%EA%B2%83-%EB%A7%90%EA%B3%A0-%EB%8D%94-%EC%8D%A8%EB%B3%B4%EA%B8%B0
 ```
 # git fetch -p   리모트 브랜치 리스트를 최신으로 업데이트 (삭제된건 로컬에서도 삭제) 
@@ -136,7 +136,7 @@ git push -d origin localBranchName  # 리모트에서 localBranchName 삭제
 git branch -u origin/development  
 
 # 현재 브랜치 정보 및 업스트림 보기
-yurey@yureyui-MacBookPro:~/vsworks/gitTest (feat/test2)$ git branch -avv
+yy@-MacBookPro:~/vsworks/gitTest (feat/test2)$ git branch -avv
   develop                   215f45e [origin/develop] Squashed commit of the following:
   feat/test1                215f45e [origin/feat/test1] Squashed commit of the following:
 * feat/test2                215f45e [origin/feat/test2: 없음] Squashed commit of the following:
@@ -228,20 +228,20 @@ Run git push origin master
 ```
 - 로컬 브랜치가 트래킹하는 리모트 브랜치 목록 보기 : 
 ```
-yurey@yureyui-MacBookPro:~/works/sticpay-web (alert)$ git branch -vv
+-MacBookPro:~/works/-web (alert)$ git branch -vv
 * alert       688ae7c [origin/alert] Merge remote-tracking branch 'origin/development' into alert
   common      4f8b63e [origin/common] feat(common): Title, TitleNav, Layout 스타일
   development 43284be [origin/development] Merge branch 'alert' into development
   master      65ac1d5 [origin/master: 3개 뒤] setup: i18n translation for DEV
 ```
-- rebase 설명 (매우중요) : https://tech.10000lab.xyz/git/git-rebase-workflow.html, https://blog.naver.com/wordcloud/222312345481
+- rebase 설명 (매우중요) : https://tech.10000lab.xyz/git/git-rebase-workflow.html, https://blog.naver.com/ /222312345481
 - git master 최신화 및 rebase 로 병합 : https://junlab.tistory.com/203
 - git 정리 잘된 문서 : https://mylko72.gitbooks.io/git/content/branch/merge.html
 - cherri-pick : https://mylko72.gitbooks.io/git/content/branch/merge.html
 
 ### git flow
-- branch 효율적으로 관리하기 (중요) : https://wordcloud.blog.me/222154352380
-- git flow 우아한형제들 사례 (중요) : https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html, https://wordcloud.blog.me/222154387552
+- branch 효율적으로 관리하기 (중요) : https:// .blog.me/222154352380
+- git flow 우아한형제들 사례 (중요) : https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html, https:// .blog.me/222154387552
 
 ### stash 
 - stash 사용법 : https://helloinyong.tistory.com/202
